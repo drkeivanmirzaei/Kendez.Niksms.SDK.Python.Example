@@ -1,0 +1,12 @@
+# Kendez.NikSms Python SDK Example Project Requirements
+# Install the official Niksms SDK from PyPI
+niksms>=1.2.0
+
+# Additional dependencies for examples
+requests>=2.28.0
+python-dotenv>=1.0.0
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0
